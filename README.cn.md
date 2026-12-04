@@ -24,6 +24,16 @@ x install huniq
 | Markdown | 0 | 144 | 36 | 1 |
 | Text | 0 | 101 | 17 | 4 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **2.4 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (2/10) — Found 6/21 approved changesets -- score normalized to 2
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/koraa/huniq>
@@ -46,12 +56,20 @@ x install huniq
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-07 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last720d | 2024-12-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last720d | 2024-12-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/huniq) 上共有 **9** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `2.7.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -62,4 +80,4 @@ huniq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T22:58:34Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:12:28Z._
