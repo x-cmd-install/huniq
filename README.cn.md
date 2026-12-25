@@ -24,16 +24,6 @@ x install huniq
 | Markdown | 0 | 144 | 36 | 1 |
 | Text | 0 | 101 | 17 | 4 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **2.4 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (2/10) — Found 6/21 approved changesets -- score normalized to 2
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/koraa/huniq>
@@ -56,12 +46,12 @@ x install huniq
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 0 | 0 | 0 | 0 | 1 | 0 |
 
 ## 改进这些数据
 
@@ -72,4 +62,4 @@ huniq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T05:56:04Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T05:49:51Z._
